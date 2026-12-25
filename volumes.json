@@ -1,0 +1,11 @@
+{
+  "volumes": [
+    "dragonfly-computer-science",
+    "dragonfly-computer-science-2",
+    "dragonfly-computer-science-3"
+  ],
+  "active": "dragonfly-computer-science",
+  "next": "dragonfly-computer-science-2",
+  "after_next": "dragonfly-computer-science-3",
+  "limit_bytes": 1000000000
+}
