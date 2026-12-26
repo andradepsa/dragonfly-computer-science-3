@@ -1,12 +1,13 @@
 {
   "project": "Dragonfly Computer Science",
   "discipline": "Computer Science",
+  "disciplines": [
+    "Computer Science"
+  ],
+  "discipline_code": "com3",
   "volume": 3,
   "repository": "dragonfly-computer-science-3",
-  "previous_volume": "dragonfly-computer-science-2",
-  "active_until_full": "dragonfly-computer-science",
-  "next_volume": "dragonfly-computer-science-2",
-  "after_next_volume": "dragonfly-computer-science-3",
+  "site_base": "https://andradepsa.github.io/dragonfly-computer-science-3",
   "central_source": "andradepsa/dragonfly",
   "limit_bytes": 1000000000
 }
